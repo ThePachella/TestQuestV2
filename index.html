@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>TestQuestv2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <table>
+    <thead>
+      <tr>
+        <th>Меню</th>
+        <th>Список</th>
+        <th>Содержимое</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+
+<div class="buttons">
+  <button onclick="openForm('new')">Добавить</button>
+  <button onclick="openForm('edit', selectedId)" id="editBtn" disabled>Редактировать</button>
+  <button onclick="deleteItem()" id="deleteBtn" disabled>Удалить</button>
+</div>
+
+
+<div id="formContainer" class="hidden">
+  <h3 id="formTitle"></h3>
+  <form id="editForm"></form>
+  <div>
+    <button type="button" onclick="saveForm()">Сохранить</button>
+    <button type="button" onclick="closeForm()">Закрыть</button>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
